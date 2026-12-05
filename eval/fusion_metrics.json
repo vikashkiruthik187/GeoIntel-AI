@@ -1,0 +1,17 @@
+{
+  "device": "cpu",
+  "epochs": 4,
+  "seed": 42,
+  "optical_only": {
+    "micro_f1": 0.0,
+    "macro_f1": 0.0
+  },
+  "sar_only": {
+    "micro_f1": 0.0,
+    "macro_f1": 0.0
+  },
+  "fused": {
+    "micro_f1": 0.0526,
+    "macro_f1": 0.014
+  }
+}

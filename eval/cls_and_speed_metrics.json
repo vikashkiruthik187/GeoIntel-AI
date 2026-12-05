@@ -1,0 +1,17 @@
+{
+  "checkpoints": {
+    "adapted_cnn": {
+      "micro_f1": 0.0,
+      "macro_f1": 0.0
+    },
+    "fusion_net": {
+      "micro_f1": 0.0526,
+      "macro_f1": 0.014
+    }
+  },
+  "speed": {
+    "n_runs": 10,
+    "mean_latency_s": 0.0213,
+    "max_latency_s": 0.0526
+  }
+}

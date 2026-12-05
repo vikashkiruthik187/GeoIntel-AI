@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/
+data/
+*.npz
+*.pt
+*.pth
+*.safetensors
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "device": "cpu",
+  "epochs": 4,
+  "seed": 42,
+  "baseline_test_micro_f1": 0.1885,
+  "baseline_test_macro_f1": 0.1239,
+  "adapted_test_micro_f1": 0.0,
+  "adapted_test_macro_f1": 0.0,
+  "checkpoint": "checkpoints\\resnet18_bigearthnet.pt"
+}

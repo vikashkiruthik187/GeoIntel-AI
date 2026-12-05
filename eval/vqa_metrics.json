@@ -1,0 +1,8 @@
+{
+  "vqa_smoke": {
+    "n_items": 3,
+    "exact_match": 0.0,
+    "prefix_match": 1.0,
+    "sample_errors": []
+  }
+}

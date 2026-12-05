@@ -1,0 +1,13 @@
+{
+  "cdvqa_smoke": {
+    "n_items": 2,
+    "exact_match": 1.0
+  },
+  "sample_change_summary": {
+    "target": "built-up",
+    "area_t1_px": 1147,
+    "area_t2_px": 2263,
+    "delta_pct": 97.3,
+    "verdict": "increased"
+  }
+}
